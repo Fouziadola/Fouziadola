@@ -56,7 +56,7 @@ I'm a Computer Science student interested in software development, machine learn
 | Project | Description | Tech |
 | --- | --- | --- |
 | **[Daily Muse](https://github.com/Fouziadola/daily_muse)** | Journaling app with private/public entries, profiles, and page themes | Next.js, TypeScript, Tailwind, Drizzle, SQLite |
-| **[TODO: Project name](https://github.com/Fouziadola/TODO)** | TODO: one line on what it does | TODO: Python, PyTorch |
+| **[Multimodal-Deep-Learning-Framework-for-Cancer-Prognosis-Prediction](https://github.com/Fouziadola/TODO)** | TODO: one line on what it does | TODO: Python, PyTorch |
 | **[TODO: Project name](https://github.com/Fouziadola/TODO)** | TODO: one line on what it does | TODO: Java, JavaFX |
 
 More of my work is in the pinned repositories below.
