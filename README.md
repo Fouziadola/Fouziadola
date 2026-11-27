@@ -56,8 +56,8 @@ I'm a Computer Science student interested in software development, machine learn
 | Project | Description | Tech |
 | --- | --- | --- |
 | **[Daily Muse](https://github.com/Fouziadola/daily_muse)** | Journaling app with private/public entries, profiles, and page themes | Next.js, TypeScript, Tailwind, Drizzle, SQLite |
-| **[Multimodal-Deep-Learning-Framework-for-Cancer-Prognosis-Prediction](https://github.com/Fouziadola/Multimodal-Deep-Learning-Framework-for-Cancer-Prognosis-Prediction)** |  The project explores how clinical information, genomic data, and histopathological whole-slide images can be used to develop models for predicting patient outcomes. | Deep Learning |
-| **[TODO: Project name](https://github.com/Fouziadola/TODO)** | TODO: one line on what it does | TODO: Java, JavaFX |
+| **[Multimodal-Deep-Learning-Framework-for-Cancer-Prognosis-Prediction](https://github.com/Fouziadola/Multimodal-Deep-Learning-Framework-for-Cancer-Prognosis-Prediction)** |  The project explores how clinical information, genomic data, and histopathological whole-slide images can be used to develop models for predicting patient outcomes | Deep Learning |
+| **[Artwork_Dataset](https://github.com/Fouziadola/Artwork_Dataset)** | 302 images and their descriptions are stored in csv file | Image |
 
 More of my work is in the pinned repositories below.
 
